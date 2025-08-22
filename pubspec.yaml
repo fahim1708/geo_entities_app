@@ -1,0 +1,39 @@
+name: geo_entities_app
+description: Entities on map center Bangladesh, CRUD via REST API.
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State
+  provider: ^6.0.0
+
+  # HTTP & multipart
+  dio: ^5.0.0
+
+  # Maps
+  google_maps_flutter: ^2.3.0
+
+  # Location
+  geolocator: ^9.0.2
+
+  # Image picking & resizing
+  image_picker: ^0.8.7+3
+  image: ^4.0.18
+  path_provider: ^2.0.0
+  path: ^1.8.2
+
+  # Utilities
+  fluttertoast: ^8.0.9
+  cached_network_image: ^3.2.3
+
+  # Optional offline DB (bonus)
+  sqflite: ^2.0.2
+  shared_preferences: ^2.0.15
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
